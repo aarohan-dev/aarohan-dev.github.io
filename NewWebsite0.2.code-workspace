@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../NewWebsite0.1/fonts"
+		},
+		{
+			"path": "../NewWebsite0.1/images"
+		},
+		{
+			"path": "../NewWebsite0.1/assets"
+		}
+	],
+	"settings": {}
+}
