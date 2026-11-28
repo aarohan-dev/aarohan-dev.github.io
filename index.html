@@ -1,56 +1,46 @@
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home – Photon Phoenix FTC</title>
-  <link rel="icon" type="image/png" href="assets/images/icon.png">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Photon Phoenix FTC</title>
+<meta name="description" content="Photon Phoenix FTC, Team 32086: a FIRST Tech Challenge robotics team from Maryland.">
+<link rel="icon" type="image/png" href="assets/images/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-  <header class="title-banner">
-    <h1>PHOTON PHOENIX FTC</h1>
-    <h2>"Blaze like a Phoenix, Shine like a Photon"</h2>
-  </header>
-  <nav class="site-nav" aria-label="Main">
-    <a class="link active" href="index.html" aria-current="page">Home</a> <a class="link" href="about-us.html">About Us</a> <a class="link" href="achievements.html">Achievements</a> <a class="link" href="contact-us.html">Contact Us</a> <a class="link" href="sponsors.html">Sponsors</a>
-  </nav>
-<main>
-  <div class="fire-wrapper">
-    <section class="carousel-container" aria-label="Team photos">
-      <button type="button" class="carousel-btn prev" onclick="prevImage()" aria-label="Previous image">‹</button>
-      <div class="carousel-track">
-        <img id="bannerImageBack" src="assets/images/IMG_0383.jpg" alt="Photon Phoenix Team Showcase" class="carousel-slide">
-        <img id="bannerImageFront" src="assets/images/IMG_0383.jpg" alt="Photon Phoenix Team Showcase" class="carousel-slide">
-      </div>
-      <button type="button" class="carousel-toggle" id="carouselToggle" onclick="toggleAutoRotate()" aria-label="Pause slideshow">
-        <svg class="icon-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1"/><rect x="14" y="4" width="5" height="16" rx="1"/></svg>
-        <svg class="icon-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
-      </button>
-      <div class="carousel-dots" id="carouselDots"></div>
-      <div class="carousel-progress" aria-hidden="true"><div class="carousel-progress-fill" id="carouselProgress"></div></div>
-      <button type="button" class="carousel-btn next" onclick="nextImage()" aria-label="Next image">›</button>
-    </section>
+<main id="main">
+<section class="fire">
+  <div class="carousel" role="group" aria-roledescription="carousel" aria-label="Team photos">
+    <button type="button" class="arrow prev" id="prev" aria-label="Previous image">‹</button>
+    <div class="track">
+      <img id="slideBack" src="assets/images/IMG_0383.jpg" alt="">
+      <img id="slideFront" src="assets/images/IMG_0383.jpg" alt="Photon Phoenix team showcase">
+    </div>
+    <div class="dots" id="dots"></div>
+    <button type="button" class="arrow next" id="next" aria-label="Next image">›</button>
   </div>
-
-  <h3 style="color: #171412;">Our Robot</h3>
-  <section class="section">
-    <img src="assets/images/robot.png" alt="Our robot" class="section-logo">
-    <p class="intro-text">
-Our robot is built from goBILDA parts and based on the goBILDA Starter Bot. Its intake pulls in the balls and passes them to the outtake, which shoots them into the hive to score points. The frame is metal, and powerful motors drive our attachments, including the intake and the wheels. Gears and a chain connect the motors to the wheels. The robot has 6 wheels and uses rollers for the intake, and everything is held together with screws. Overall, this robot uses our engineering and coding skills and a simple design to win the robot game.
-    </p>
+</section>
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>#32086</b>Team number</div>
+    <div class="stat"><b>13</b>Team members</div>
+    <div class="stat"><b>3</b>Qualifiers entered</div>
+  </div>
+  <h2 class="title">Who We Are</h2>
+  <p class="lead" style="max-width:800px;margin:0 auto 16px;text-align:center">Last year we were a rookie team and made it to states. This year we are back with a fresh start, rising from our ashes with new feathers to build new achievements.</p>
+  <p style="text-align:center"><a class="btn" href="about-us.html">Meet the Team</a><a class="btn dark" href="achievements.html">Our Achievements</a></p>
+  <h2 class="title">Our Robot</h2>
+  <section class="split">
+    <img src="assets/images/robot.png" alt="Our GoBilda-based competition robot" loading="lazy">
+    <div>
+      <p class="lead">Our robot is built from GoBilda parts and based on the GoBilda starter bot.</p>
+      <p>An intake with rollers pulls in the balls and passes them to the outtake, which shoots them into the hive to score points. Motors power the intake and wheels, and gears and a chain drive the six wheels. Everything is built from metal and held together with screws.</p>
+      <p>The design is simple on purpose: it combines our engineering and coding skills into a robot built to win the game.</p>
+    </div>
   </section>
+</div>
 </main>
-<footer>
-  <p><strong>Photon Phoenix FTC — Team #32086</strong></p>
-  <p>Blaze like a Phoenix, Shine like a Photon</p>
-  <p>
-    <a href="contact-us.html">Contact Us</a> |
-    <a href="https://www.youtube.com/@FTC_PhotonPhoenix"><img src="assets/images/youtube.png" alt="YouTube" class="social-icon"></a>
-    <a href="https://instagram.com"><img src="assets/images/instagram.png" alt="Instagram" class="social-icon"></a>
-  </p>
-  <p>&copy; 2026 Photon Phoenix. All rights reserved.</p>
-</footer>
 </body>
 </html>
