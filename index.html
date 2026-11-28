@@ -9,20 +9,19 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="title-banner">
-    <h1>PHOTON PHOENIX FTC</h1>
-    <h2>"Blaze like a Phoenix, Shine like a Photon"</h2>
+  <header class="title-banner" id="noscroll">
+    <img src="assets/images/icon.png" alt="P" width="50rem" height="50rem"><h1>PHOTON PHOENIX FTC</h1>
+    <nav class="site-nav" aria-label="Main">
+      <a class="link active" href="index.html" aria-current="page">Home</a> <a class="link" href="about-us.html">About Us</a> <a class="link" href="achievements.html">Achievements</a> <a class="link" href="contact-us.html">Contact Us</a> <a class="link" href="sponsors.html">Sponsors</a>
+    </nav>
   </header>
-  <nav class="site-nav" aria-label="Main">
-    <a class="link active" href="index.html" aria-current="page">Home</a> <a class="link" href="about-us.html">About Us</a> <a class="link" href="achievements.html">Achievements</a> <a class="link" href="contact-us.html">Contact Us</a> <a class="link" href="sponsors.html">Sponsors</a>
-  </nav>
 <main>
   <div class="fire-wrapper">
     <section class="carousel-container" aria-label="Team photos">
       <button type="button" class="carousel-btn prev" onclick="prevImage()" aria-label="Previous image">‹</button>
       <div class="carousel-track">
-        <img id="bannerImageBack" src="assets/images/IMG_0383.jpg" alt="Photon Phoenix Team Showcase" class="carousel-slide">
-        <img id="bannerImageFront" src="assets/images/IMG_0383.jpg" alt="Photon Phoenix Team Showcase" class="carousel-slide">
+        <img id="bannerImageBack" src="assets/carousel/IMG_0383.jpg" alt="Photon Phoenix Team Showcase" class="carousel-slide">
+        <img id="bannerImageFront" src="assets/carousel/IMG_0383.jpg" alt="Photon Phoenix Team Showcase" class="carousel-slide">
       </div>
       <button type="button" class="carousel-toggle" id="carouselToggle" onclick="toggleAutoRotate()" aria-label="Pause slideshow">
         <svg class="icon-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1"/><rect x="14" y="4" width="5" height="16" rx="1"/></svg>

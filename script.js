@@ -1,10 +1,9 @@
 const images = [
-  "assets/images/IMG_0383.jpg",
-  "assets/images/IMG_0387.jpg",
-  "assets/images/IMG_0386.jpg",
-  "assets/images/IMG_0385.jpg",
-  "assets/images/IMG_0384.jpg",
-  "assets/images/IMG_0460.jpg",
+  "assets/carousel/IMG_0383.jpg",
+  "assets/carousel/IMG_0386.jpg",
+  "assets/carousel/IMG_0385.jpg",
+  "assets/carousel/IMG_0384.jpg",
+  "assets/carousel/IMG_0460.jpg",
 ];
 
 let currentIndex = 0;
@@ -137,3 +136,15 @@ document.addEventListener("DOMContentLoaded", function () {
   resetTimer();
   requestAnimationFrame(tick);
 });
+window.onscroll = function() {myFunction()};
+
+var header = document.getElementById("noscroll");
+var sticky = header.offsetTop;
+
+function myFunction() {
+  if (window.pageYOffset > sticky) {
+    header.classList.add("sticky");
+  } else {
+    header.classList.remove("sticky");
+  }
+}
