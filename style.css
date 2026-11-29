@@ -714,3 +714,7 @@ main a:hover {
 .team-photo {
   margin: 72px 0 36px;
 }
+#noscroll {
+  border-bottom: 4px solid orange;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+}
