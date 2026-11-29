@@ -501,7 +501,7 @@ iframe {
 .page-divider {
   width: 92%;
   margin: 30px auto;
-  border: 1px solid #171412;
+  border: 1px solid #f0e9e1;
 }
 
 .centered { text-align: center; }
@@ -613,4 +613,100 @@ main a:link,
 main a:visited,
 main a:hover {
   color: #171412;
+}
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: 56px 20px 28px;
+  line-height: 1.2;
+  color: #171412;
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+}
+
+
+
+.lead {
+  font-size: 1.15rem;
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.sponsor {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 28px;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.sponsor + .sponsor {
+  margin-top: 24px;
+}
+
+.sponsor img {
+  display: block;
+  width: 100%;
+  object-fit: contain;
+}
+
+.sponsor h3 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  text-align: left;
+  color: #171412;
+}
+
+.sponsor p {
+  margin: 0;
+}
+
+.cta {
+  text-align: center;
+  margin: 40px 0 0;
+}
+
+.btn {
+  display: inline-block;
+  background: #f78c05;
+  font-weight: bold;
+  padding: 12px 26px;
+  border-radius: 30px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn:link,
+.btn:visited,
+.btn:hover {
+  color: #171412;
+}
+
+.btn:hover {
+  background: #ffa733;
+  transform: translateY(-2px);
+}
+
+@media screen and (max-width: 768px) {
+  .sponsor {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .sponsor img {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+}
+  .sponsor h3 {
+    text-align: center;
+  }
 }
