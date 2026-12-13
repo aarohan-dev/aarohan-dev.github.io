@@ -2,6 +2,11 @@
   font-family: 'myFont';
   src: url('fonts/trebuc.ttf');
 }
+@media screen and (max-width: 768px) {
+  .awardtext {
+    position: static;
+  }
+}
 
 body {
   margin: 0;
