@@ -2,11 +2,7 @@
   font-family: 'myFont';
   src: url('fonts/trebuc.ttf');
 }
-@media screen and (max-width: 768px) {
-  .awardtext {
-    position: static;
-  }
-}
+
 
 body {
   margin: 0;
@@ -734,4 +730,9 @@ main a:hover {
 .awardtext {
     position: absolute;
     right: 50%;
+}
+@media screen and (max-width: 1200px) {
+  .awardtext {
+    position: static;
+  }
 }
