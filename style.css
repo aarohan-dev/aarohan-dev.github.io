@@ -504,7 +504,13 @@ iframe {
   border: 1px solid #171412;
 }
 
-.centered { text-align: center; }
+.centered { 
+  text-align: center; 
+}
+.right { 
+  text-align: right; 
+  padding-right: 10%;
+}
 
 .external-links {
   margin: 24px 0 56px;
@@ -717,4 +723,8 @@ main a:hover {
 #noscroll {
   border-bottom: 4px solid orange;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+}
+.awardtext {
+    position: absolute;
+    right: 50%;
 }
