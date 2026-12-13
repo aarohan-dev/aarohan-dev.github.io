@@ -488,6 +488,7 @@ iframe {
 .section-heading {
   color: #171412;
   font-size: 2rem;
+  text-align: left;
 }
 
 .achievements-list {
@@ -511,6 +512,7 @@ iframe {
   text-align: right; 
   padding-right: 10%;
 }
+
 
 .external-links {
   margin: 24px 0 56px;
