@@ -736,3 +736,25 @@ main a:hover {
     position: static;
   }
 }
+.team-photo {
+  position: relative;
+  overflow: hidden;
+  margin: 0 0 36px;
+  padding: 40px 16px;
+}
+
+.team-backdrop {
+  position: absolute;
+  inset: -40px;
+  background-image: url("assets/images/team.png");
+  background-size: cover;
+  background-position: center;
+  filter: blur(2px) brightness(0.65);
+  opacity: 0.45;
+  z-index: 0;
+}
+
+.team-foreground {
+  position: relative;
+  z-index: 1;
+}
