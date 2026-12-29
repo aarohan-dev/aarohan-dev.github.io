@@ -1,5 +1,6 @@
 const images = [
   "assets/carousel/IMG_0383.jpg",
+  "assets/images/team.png",
   "assets/carousel/IMG_0386.jpg",
   "assets/carousel/IMG_0385.jpg",
   "assets/carousel/IMG_0384.jpg",
